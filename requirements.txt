@@ -1,0 +1,3 @@
+# Explicit versions kept minimal; stdlib Tkinter is used for UI.
+PyYAML>=6.0
+Pillow>=10.0

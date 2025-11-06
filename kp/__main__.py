@@ -1,0 +1,17 @@
+"""
+Package entrypoint: `python -m kp`
+
+Creates and runs the App.
+"""
+from __future__ import annotations
+
+from .ui.app import App
+
+
+def main() -> None:
+    app = App()
+    app.mainloop()
+
+
+if __name__ == "__main__":
+    main()

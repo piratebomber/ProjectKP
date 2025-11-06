@@ -1,0 +1,1 @@
+# Subpackage marker for asset generation code

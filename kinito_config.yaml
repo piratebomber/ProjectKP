@@ -1,0 +1,48 @@
+# Application-wide configuration for KinitoPy.
+# Safe defaults: all effects are confined to the local sandbox unless explicitly enabled.
+
+safe_mode: true
+real_desktop_integration: false
+
+# Sandbox root used when safe_mode is true. Relative paths resolve from project root.
+sandbox_root: sandbox
+
+# Desktop folder name within the sandbox.
+sandbox_desktop_name: Desktop
+
+# Persistence configuration
+persistence:
+  save_dir: sandbox/app_data
+  state_file: state.json
+
+# UI configuration
+ui:
+  window_title: "KinitoPy - Project KP"
+  width: 1000
+  height: 700
+  background: "#0b0b0f"
+  wallpaper_mode: "system"
+  wallpaper_parallax: 0.03
+  transition_glitch: true
+  transition_fade: false
+
+# Minigame settings
+minigames:
+  maze:
+    rows: 15
+    cols: 21
+    cell_size: 24
+  terminal_puzzle:
+    prompt: "unlock CORE: enter phrase ->"
+    target_phrase: "THE DOOR OPENS"
+
+# Permissions and horror knobs
+permissions:
+  ask_personal_questions: true
+  allow_open_system_apps: false
+  allowed_apps: ["notepad.exe", "calc.exe"]
+
+horror:
+  escalation_speed: 1.0
+  imagery_intensity: 2
+  enable_overlays: true
